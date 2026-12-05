@@ -58,7 +58,7 @@
 //             {[0, 1.4, 2.8, 4.2].map((d) => (
 //               <i key={d} style={{ animationDelay: `${d}s` }} className="absolute inset-0 scale-[.08] animate-ring rounded-full border border-accent/35 opacity-0" />
 //             ))}
-//             <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(253,130,7,.35)]" />
+//             <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(90,169,255,.35)]" />
 //           </div>
 
 //           <img src={logo} alt="Team LCE" className="relative h-12 w-fit" />
@@ -196,7 +196,7 @@
 //             {[0, 1.4, 2.8, 4.2].map((d) => (
 //               <i key={d} style={{ animationDelay: `${d}s` }} className="absolute inset-0 scale-[.08] animate-ring rounded-full border border-accent/35 opacity-0" />
 //             ))}
-//             <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(253,130,7,.35)]" />
+//             <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(90,169,255,.35)]" />
 //           </div>
 
 //           <img src={logo} alt="Team LCE" className="relative h-12 w-fit" />
@@ -252,7 +252,7 @@
 
 
 import { useState } from 'react'
-import logo from '../../assets/logo.png'
+import Logo from '../ui/Logo'
 import Background from '../layout/Background'
 import Button from '../ui/Button'
 import Field from './Field'
@@ -306,10 +306,10 @@ export default function LoginPage() {
             {[0, 1.4, 2.8, 4.2].map((d) => (
               <i key={d} style={{ animationDelay: `${d}s` }} className="absolute inset-0 scale-[.08] animate-ring rounded-full border border-accent/35 opacity-0" />
             ))}
-            <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(253,130,7,.35)]" />
+            <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(90,169,255,.35)]" />
           </div>
 
-          <img src={logo} alt="Team LCE" className="relative h-12 w-fit" />
+          <Logo className="relative h-12 text-[17px]" />
 
           <div className="relative">
             <div className="flex items-center gap-3.5 text-[11px] font-medium tracking-[.3em] text-soft before:h-px before:w-[34px] before:bg-accent before:content-['']">
@@ -330,7 +330,7 @@ export default function LoginPage() {
         {/* ---------- RIGHT: form ---------- */}
         <div className="flex items-center justify-center px-[clamp(20px,4vw,64px)] py-12 lt1100:py-10">
           <div className="w-full max-w-[460px]">
-            <img src={logo} alt="Team LCE" className="mx-auto mb-8 hidden h-11 lt1100:block" />
+            <div className="mb-8 hidden justify-center lt1100:flex"><Logo className="h-11 text-[16px]" /></div>
 
             <div className="rounded-2xl border border-line2 bg-[rgba(12,12,15,.66)] p-[clamp(26px,4vw,44px)] shadow-[0_40px_100px_-40px_#000] backdrop-blur-[24px] backdrop-saturate-150">
               <h2 className="text-[clamp(1.8rem,3vw,2.3rem)] font-extrabold leading-none tracking-[-.04em]">
@@ -353,7 +353,7 @@ export default function LoginPage() {
               </form>
             </div>
 
-            <p className="mt-6 text-center text-[10px] tracking-[.22em] text-dim">© TEAM LCE — CANDIDATE DIGITAL COMMAND CENTRE</p>
+            <p className="mt-6 text-center text-[10px] tracking-[.22em] text-dim">CANDIDATE DIGITAL COMMAND CENTRE</p>
           </div>
         </div>
       </div>

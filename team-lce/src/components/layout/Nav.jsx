@@ -56,7 +56,7 @@
 
 // after api
 
-import logo from '../../assets/logo.png'
+import Logo from '../ui/Logo'
 import Button from '../ui/Button'
 
 const LINKS = [
@@ -76,7 +76,7 @@ export default function Nav({ scrolled, user, onLogout }) {
         }`}
     >
       <a href="#top" aria-label="Team LCE — home" className="shrink-0">
-        <img src={logo} alt="Team LCE" className={`w-auto transition-[height] duration-500 ease-expo ${scrolled ? 'h-8' : 'h-10'}`} />
+        <Logo className={`text-[15px] transition-[height] duration-500 ease-expo ${scrolled ? 'h-8' : 'h-10'}`} />
       </a>
 
       <div className="flex gap-[34px] text-[11px] font-medium tracking-[.22em] lt1180:hidden">

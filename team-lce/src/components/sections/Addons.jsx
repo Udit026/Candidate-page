@@ -25,7 +25,7 @@ export default function Addons({ q }) {
                   odd:border-r odd:border-line odd:pr-[34px] even:pl-[34px]
                   lt860:!border-r-0 lt860:!px-0 lt860:py-5`}
               >
-                <span className={`pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(253,130,7,.09),transparent_70%)] transition-opacity duration-[600ms] ${sel ? 'opacity-100' : 'opacity-0'}`} />
+                <span className={`pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(90,169,255,.09),transparent_70%)] transition-opacity duration-[600ms] ${sel ? 'opacity-100' : 'opacity-0'}`} />
                 <span className={`relative w-[22px] text-[11px] font-medium transition-colors duration-[400ms] ${sel ? 'text-accent' : 'text-dim'}`}>{String(i + 1).padStart(2, '0')}</span>
                 <div className="relative flex-1">
                   <b className="block text-[1.08rem] font-medium tracking-[-.01em]">{a.name}</b>

@@ -63,7 +63,7 @@
 //             </div>
 //           </Reveal>
 
-//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(253,130,7,.10),rgba(255,176,77,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
+//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(90,169,255,.10),rgba(168,212,255,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
 //             <small className="text-[11px] font-medium tracking-[.3em] text-soft">FIRST MONTH INVOICE</small>
 //             <div className="mb-2.5 mt-[22px] break-words text-big font-extralight leading-none tracking-[-.055em] tabular-nums">{inr(grand)}</div>
 //             <div className="mb-[22px] mt-5">
@@ -155,7 +155,7 @@
 //             </div>
 //           </Reveal>
 
-//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(253,130,7,.10),rgba(255,176,77,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
+//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(90,169,255,.10),rgba(168,212,255,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
 //             <small className="text-[11px] font-medium tracking-[.3em] text-soft">FIRST MONTH INVOICE</small>
 //             <div className="mb-2.5 mt-[22px] break-words text-big font-extralight leading-none tracking-[-.055em] tabular-nums">{inr(grand)}</div>
 //             <div className="mb-[22px] mt-5">
@@ -256,7 +256,7 @@
 //             </div>
 //           </Reveal>
 
-//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(253,130,7,.10),rgba(255,176,77,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
+//           <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(90,169,255,.10),rgba(168,212,255,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
 //             <small className="text-[11px] font-medium tracking-[.3em] text-soft">FIRST MONTH INVOICE</small>
 //             <div className="mb-2.5 mt-[22px] break-words text-big font-extralight leading-none tracking-[-.055em] tabular-nums">{inr(grand)}</div>
 //             <div className="mb-[22px] mt-5">
@@ -360,7 +360,7 @@ export default function Quotation({ q, grand, user }) {
             </div>
           </Reveal>
 
-          <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(253,130,7,.10),rgba(255,176,77,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
+          <Reveal delay={3} className="rounded-[10px] border border-line2 bg-[linear-gradient(160deg,rgba(90,169,255,.10),rgba(168,212,255,.03)_60%,rgba(255,255,255,.02))] p-[clamp(28px,3vw,44px)] ge1101:sticky ge1101:top-[120px]">
             <small className="text-[11px] font-medium tracking-[.3em] text-soft">FIRST MONTH INVOICE</small>
             <div className="mb-2.5 mt-[22px] break-words text-big font-extralight leading-none tracking-[-.055em] tabular-nums">{inr(grand)}</div>
             <div className="mb-[22px] mt-5">

@@ -14,9 +14,9 @@ export default {
     },
     extend: {
       colors: {
-        // ===== BRAND COLOURS — change saffron here and the whole site updates =====
-        accent: '#FD8207',   // saffron (taken from the Team LCE logo)
-        accent2: '#FFB04D',  // light saffron
+        // ===== BRAND COLOURS — change the blue here and the whole site updates =====
+        accent: '#5AA9FF',   // light blue
+        accent2: '#A8D4FF',  // lighter blue
         // ==========================================================================
         bg: '#050506',
         bg2: '#0a0a0c',
@@ -58,7 +58,7 @@ export default {
       },
       transitionTimingFunction: { expo: 'cubic-bezier(.22,1,.36,1)' },
       boxShadow: {
-        glow: '0 30px 80px -30px rgba(253,130,7,.35)',
+        glow: '0 30px 80px -30px rgba(90,169,255,.35)',
         waglow: '0 30px 80px -30px rgba(37,211,102,.3)',
       },
       keyframes: {

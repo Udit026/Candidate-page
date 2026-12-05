@@ -1,7 +1,35 @@
-team-lce-git-backup/
+# team-lce-git-backup/
+# **/node_modules/
+# **/.env
+# **/.env.*
+# !**/.env.example
+# **/dist/
+# **/build/
+
+
+
+
+
+# Dependencies
+node_modules/
 **/node_modules/
-**/.env
-**/.env.*
-!**/.env.example
-**/dist/
-**/build/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/

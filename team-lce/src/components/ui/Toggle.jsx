@@ -3,7 +3,7 @@ export default function Toggle({ on }) {
   return (
     <span
       className={`relative h-[26px] w-[46px] shrink-0 rounded-full border transition-all duration-500 ease-expo ${
-        on ? 'border-accent bg-accent shadow-[0_0_22px_rgba(253,130,7,.35)]' : 'border-line2'
+        on ? 'border-accent bg-accent shadow-[0_0_22px_rgba(90,169,255,.35)]' : 'border-line2'
       }`}
     >
       <span

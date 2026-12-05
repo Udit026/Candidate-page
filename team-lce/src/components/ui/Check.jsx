@@ -1,4 +1,4 @@
-/** Saffron tick-box (visual only — put it inside a clickable element). */
+/** Light-blue tick-box (visual only — put it inside a clickable element). */
 export default function Check({ on, className = '' }) {
   return (
     <span

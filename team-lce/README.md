@@ -13,13 +13,13 @@ npm run build      # production build -> dist/
 ```
 team-lce/
 ├── index.html                 # fonts, title, favicon
-├── tailwind.config.js         # 🎨 COLORS (saffron), fonts, animations, breakpoints
-├── public/logo.png            # favicon
+├── tailwind.config.js         # 🎨 COLORS (light-blue), fonts, animations, breakpoints
+├── public/favicon.svg         # favicon
 └── src/
     ├── main.jsx               # entry
     ├── App.jsx                # saare sections yahan jude hain (order badalna ho to yahin)
     ├── index.css              # global css (grain, dots mask, range slider)
-    ├── assets/logo.png        # navbar logo (src/components/layout/Nav.jsx mein use hua)
+    ├── components/ui/Logo.jsx   # navbar + login logo (yahin se badlo)
     │
     ├── context/AuthContext.jsx # 🔐 login / register / logout (localStorage, demo)
     ├── data/rateCard.js       # 💰 saari prices, packages, WhatsApp packs, add-ons, contact email/phone
@@ -43,10 +43,10 @@ team-lce/
 ## Common changes
 | Kya badalna hai | Kahan |
 |---|---|
-| Saffron color | `tailwind.config.js` → `colors.accent` / `accent2` (+ `rgba(253,130,7,…)` wali glow values) |
+| Light-blue color | `tailwind.config.js` → `colors.accent` / `accent2` (+ `rgba(90,169,255,…)` wali glow values) |
 | Prices / items / text of packages | `src/data/rateCard.js` |
 | Email / phone | `src/data/rateCard.js` → `CONTACT` |
-| Logo | `src/assets/logo.png` (navbar) and `public/logo.png` (favicon) |
+| Logo | `src/components/ui/Logo.jsx` (navbar + login) and `public/favicon.svg` (favicon) |
 | Hero / About text | `src/components/sections/Hero.jsx`, `About.jsx` |
 | Button style | `src/components/ui/Button.jsx` |
 

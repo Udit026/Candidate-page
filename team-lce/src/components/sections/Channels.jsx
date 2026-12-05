@@ -48,7 +48,7 @@ export default function Channels({ q }) {
                 onClick={() => q.applyPreset(p.id)}
                 className={`flex flex-col gap-1.5 rounded-[10px] border p-5 pb-[18px] text-left transition-all duration-[450ms] ease-expo ${
                   on
-                    ? 'border-accent/65 bg-[linear-gradient(180deg,rgba(253,130,7,.13),rgba(253,130,7,.02))] shadow-[0_24px_60px_-30px_rgba(253,130,7,.35)]'
+                    ? 'border-accent/65 bg-[linear-gradient(180deg,rgba(90,169,255,.13),rgba(90,169,255,.02))] shadow-[0_24px_60px_-30px_rgba(90,169,255,.35)]'
                     : 'border-line bg-white/[.02] hover:border-line2'
                 }`}
               >

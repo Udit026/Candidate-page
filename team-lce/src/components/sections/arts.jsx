@@ -3,10 +3,10 @@
 const post = (a, b, i) => {
   const n = i + 1
   const bg = n % 4 === 0
-    ? 'bg-[linear-gradient(135deg,rgba(255,255,255,.14),rgba(253,130,7,.2))]'
+    ? 'bg-[linear-gradient(135deg,rgba(255,255,255,.14),rgba(90,169,255,.2))]'
     : n % 3 === 0
-    ? 'bg-[linear-gradient(135deg,rgba(255,176,77,.35),rgba(20,20,30,.4))]'
-    : 'bg-[linear-gradient(135deg,rgba(253,130,7,.45),rgba(70,40,15,.4))]'
+    ? 'bg-[linear-gradient(135deg,rgba(168,212,255,.35),rgba(20,20,30,.4))]'
+    : 'bg-[linear-gradient(135deg,rgba(90,169,255,.45),rgba(15,40,75,.4))]'
   return (
     <div key={i} className="w-[170px] rounded-xl border border-line2 bg-white/[.03] p-3 backdrop-blur-[6px]">
       <div className={`rounded-lg ${bg} ${n % 3 === 0 ? 'h-[170px]' : 'h-[120px]'}`} />
@@ -29,7 +29,7 @@ const COL_STYLE = [{ animationDuration: '22s' }, { animationDuration: '28s', mar
 
 export function FeedArt() {
   return (
-    <div className="absolute inset-0 bg-[radial-gradient(ellipse_55%_65%_at_72%_38%,rgba(253,130,7,.25),transparent_65%)]">
+    <div className="absolute inset-0 bg-[radial-gradient(ellipse_55%_65%_at_72%_38%,rgba(90,169,255,.25),transparent_65%)]">
       <div aria-hidden="true" className="absolute right-[clamp(20px,10vw,200px)] top-[14%] flex -rotate-[8deg] gap-[18px] lt1100:opacity-50 lt860:-right-10 lt860:opacity-[.35]">
         {COLS.map((col, ci) => (
           <div key={ci} style={COL_STYLE[ci]} className="flex animate-scrollUp flex-col gap-[18px]">
@@ -73,7 +73,7 @@ export function ChatArt() {
 
 export function FieldArt() {
   return (
-    <div className="absolute inset-0 bg-[conic-gradient(from_200deg_at_70%_45%,rgba(253,130,7,.2),rgba(255,176,77,.1),rgba(253,130,7,.05),rgba(253,130,7,.2))]">
+    <div className="absolute inset-0 bg-[conic-gradient(from_200deg_at_70%_45%,rgba(90,169,255,.2),rgba(168,212,255,.1),rgba(90,169,255,.05),rgba(90,169,255,.2))]">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_70%_45%,transparent_0%,#050506_70%)]" />
     </div>
   )
@@ -81,7 +81,7 @@ export function FieldArt() {
 
 export function ProfileArt() {
   return (
-    <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_70%_at_75%_40%,rgba(253,130,7,.22),transparent_65%),linear-gradient(180deg,#07080c,#050506)]">
+    <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_70%_at_75%_40%,rgba(90,169,255,.22),transparent_65%),linear-gradient(180deg,#07080c,#050506)]">
       <div className="dots dots-profile absolute inset-0" />
     </div>
   )

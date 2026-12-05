@@ -1,7 +1,7 @@
 // /**
 //  * Pill button with hover "fill" animation.
-//  *  variant="outline" -> saffron fill on hover
-//  *  variant="solid"   -> saffron button, white fill on hover
+//  *  variant="outline" -> light-blue fill on hover
+//  *  variant="solid"   -> light-blue button, white fill on hover
 //  */
 // const base =
 //   'relative isolate inline-flex items-center gap-3 overflow-hidden whitespace-nowrap rounded-full border font-semibold tracking-[.2em] ' +
@@ -30,8 +30,8 @@
 
 /**
  * Pill button with hover "fill" animation.
- *  variant="outline" -> saffron fill on hover
- *  variant="solid"   -> saffron button, white fill on hover
+ *  variant="outline" -> light-blue fill on hover
+ *  variant="solid"   -> light-blue button, white fill on hover
  */
 const base =
   'relative isolate inline-flex max-w-full items-center justify-center gap-3 overflow-hidden rounded-full border text-center font-semibold tracking-[.2em] leading-snug ' +

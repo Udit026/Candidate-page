@@ -17,7 +17,7 @@
 //             className={`absolute inset-0 scale-[.08] animate-ring rounded-full border opacity-0 ${i === 4 ? 'border-wa/35' : 'border-accent/35'}`}
 //           />
 //         ))}
-//         <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(253,130,7,.35)]" />
+//         <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(90,169,255,.35)]" />
 //       </div>
 
 //       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,6,.3)_0%,rgba(5,5,6,0)_40%,rgba(5,5,6,.7)_78%,#050506_100%)]" />
@@ -82,7 +82,7 @@ export default function Hero() {
             className={`absolute inset-0 scale-[.08] animate-ring rounded-full border opacity-0 ${i === 4 ? 'border-wa/35' : 'border-accent/35'}`}
           />
         ))}
-        <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(253,130,7,.35)]" />
+        <b className="absolute left-1/2 top-1/2 -m-[7px] h-3.5 w-3.5 rounded-full bg-accent shadow-[0_0_40px_10px_rgba(90,169,255,.35)]" />
       </div>
 
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,5,6,.3)_0%,rgba(5,5,6,0)_40%,rgba(5,5,6,.7)_78%,#050506_100%)]" />
